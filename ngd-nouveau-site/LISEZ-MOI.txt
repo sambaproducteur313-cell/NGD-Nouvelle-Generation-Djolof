@@ -1,0 +1,31 @@
+NOUVEAU SITE — NOUVELLE GÉNÉRATION DU DJOLOF (NGD)
+
+PRÉREQUIS
+- Hébergement compatible PHP 8.0 ou supérieur (PHP 7.4 minimum)
+- Extensions PHP PDO_SQLite, GD et Fileinfo activées
+- HTTPS recommandé et fortement conseillé
+
+INSTALLATION
+1. Décompressez le dossier ngd-nouveau.
+2. Envoyez tout son contenu dans le dossier public de votre hébergement (par exemple public_html/).
+3. Ouvrez config.php et remplacez ADMIN_PASSWORD par un mot de passe administrateur personnel, long et unique.
+4. Accordez au serveur PHP les droits d'écriture sur les dossiers data/ et uploads/ (souvent 755 ou 775 selon l'hébergeur).
+5. Visitez https://votre-domaine/ pour le site public et l'espace membre.
+6. Visitez https://votre-domaine/admin.html pour l'administration.
+7. Dans l'administration, connectez-vous avec le mot de passe défini à l'étape 3, puis créez les codes individuels des membres.
+
+CARTE DE MEMBRE
+Le membre saisit son code, renseigne ses informations et ajoute une photo. Le bouton de téléchargement ouvre la fenêtre d'impression avec le recto et le verso sur une même page. Choisissez « Enregistrer au format PDF » comme imprimante de destination.
+
+ADRESSE OFFICIELLE
+lanouvellegenerationdudjolof@gmail.com
+Téléphone : +221 70 005 40 30
+
+COMMUNES
+Linguère, Dahra, Barkédji, Gassane, Thiargny, Thiél, Boulal, Déaly, Thiamène Pass, Affé Djolof, Sagatta Djolof, Dodji, Labgar, Ouarkhokh, Kamb, Yang-Yang, Mboula, Téssékéré Forage et Mbeuleukhé.
+
+SÉCURITÉ ET SAUVEGARDE
+- Changez impérativement le mot de passe par défaut avant la mise en ligne.
+- Activez HTTPS avec votre hébergeur.
+- Sauvegardez régulièrement data/ngd.sqlite et le dossier uploads/.
+- Ne supprimez pas data/ si vous souhaitez conserver les membres et leurs codes.
